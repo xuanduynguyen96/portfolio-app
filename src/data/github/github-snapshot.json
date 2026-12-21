@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "login": "xuanduynguyen96",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-21",
   "accountCreated": "2019-11-24",
   "pinned": [],
   "repos": [
@@ -133,7 +133,7 @@
       "description": null,
       "homepage": null,
       "createdWeek": "2026-10-12",
-      "pushedWeek": "2026-12-07",
+      "pushedWeek": "2026-12-14",
       "isArchived": false,
       "stars": 0,
       "primaryLanguage": "TypeScript",
@@ -251,6 +251,26 @@
       "githubEntries": [],
       "workflowFiles": [],
       "commits": 2
+    },
+    {
+      "name": "snap-pull-releases",
+      "url": "https://github.com/xuanduynguyen96/snap-pull-releases",
+      "description": null,
+      "homepage": null,
+      "createdWeek": "2026-12-14",
+      "pushedWeek": "2026-12-14",
+      "isArchived": false,
+      "stars": 0,
+      "primaryLanguage": null,
+      "languages": [],
+      "topics": [],
+      "license": null,
+      "rootEntries": [
+        "README.md"
+      ],
+      "githubEntries": [],
+      "workflowFiles": [],
+      "commits": 1
     },
     {
       "name": "spring-jenkins",
@@ -371,10 +391,14 @@
       {
         "start": "2026-10-19",
         "count": 4
+      },
+      {
+        "start": "2026-12-14",
+        "count": 2
       }
     ],
     "totals": {
-      "commits": 27,
+      "commits": 28,
       "pullRequests": 9,
       "reviews": 0,
       "issues": 0
